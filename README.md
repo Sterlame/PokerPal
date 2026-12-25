@@ -4,6 +4,7 @@ A poker trainer in short, tappable lessons. It covers Texas hold'em from "what b
 
 - 93 lessons in 12 units, including 8 full hands to play out
 - 21 endless drills, a glossary of 119 terms and an all-in or fold chart
+- A practice table: a six-player tournament against computer opponents with three playing styles, rising blinds, hints on request and a review of your costliest decisions
 - Streaks, XP and a daily goal
 - Tap a dotted word in a lesson for its meaning, and see where you sit on a table diagram
 - Missed questions come back in later lessons
@@ -30,9 +31,12 @@ Everything is in `index.html`:
 - `AT` says where people sit in a question, for the table diagram.
 - `CORE` and `U` are the lessons. A question is `[prompt, cards, options with the right one first, why]`.
 - `GEN` holds the random question makers.
+- `POST` and `policy` say how each computer opponent plays, `LV` is the blind schedule, and `think` and `review` are the dog's advice.
 
 Lesson ids and the order of questions inside a lesson are part of saved progress. Add new questions at the end of a lesson, and don't reuse or rename ids.
 
 ## About the numbers
+
+At the practice table, computer players choose their moves without seeing anyone else's cards. The dog's advice works the same way: it estimates what each opponent could hold from how they have played the hand, then deals out the rest of the cards many times.
 
 The shove chart and drills are simplified estimates against loose callers. They ignore antes and prize jumps, and they are not solver output.
