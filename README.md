@@ -20,7 +20,7 @@ Progress is kept in the browser's `localStorage`, under the key `firehall-poker`
 
 Clearing site data erases it. Safari can also clear it after about a week without a visit, unless the app is added to the Home Screen. Use **Copy my progress** and **Restore progress** at the bottom of the page to back up or move to another device. Restoring keeps the best results from both.
 
-The only outside request is to Google Fonts. Without it, the page uses system fonts.
+The app makes no outside requests. Its two typefaces, Bowlby One and Figtree, are in `fonts/` under the SIL Open Font License. `sw.js` keeps a copy of the app so it opens offline, and always fetches the newest version when there is a connection.
 
 ## Edit it
 
