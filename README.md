@@ -4,7 +4,8 @@ A poker trainer in short, tappable lessons. It covers Texas hold'em from "what b
 
 - 93 lessons in 12 units, including 8 full hands to play out
 - 21 endless drills, a glossary of 119 terms and an all-in or fold chart
-- A practice table: a six-player tournament against computer opponents with three playing styles, rising blinds, hints on request and a review of your costliest decisions
+- A practice table: a six-player tournament against computer opponents with three playing styles, rising blinds, labeled seats, hints on request and a review of your costliest decisions
+- Sound effects, made in the browser with no audio files, with quiet and off settings
 - Streaks, XP and a daily goal
 - Tap a dotted word in a lesson for its meaning, and see where you sit on a table diagram
 - Missed questions come back in later lessons
